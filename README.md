@@ -9,7 +9,7 @@ https://demo-reg-clas-canciones1-bg3d.onrender.com/
 
 Cada sprint cierra con un incremento en producción: un servicio FastAPI publicado en Render que lee un único archivo, `models/modelo.pkl`, con el modelo entrenado y su ficha.
 
-> Universidad Central, Ingeniería de Sistemas, 2026-2. Autor: **[Nombre del estudiante]**
+> Universidad Central, Ingeniería de Sistemas, 2026-2.
 
 ---
 
